@@ -1,0 +1,3759 @@
+/* ==========================================
+   RESET & GLOBAL STYLES
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#111;
+    color:#fff;
+    line-height:1.7;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+section{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.4rem;
+    color:#FFD700;
+    margin-bottom:20px;
+}
+
+.section-intro{
+    max-width:800px;
+    margin:0 auto 60px;
+    text-align:center;
+    color:#ddd;
+    font-size:1.05rem;
+}
+
+
+
+/* ==========================================
+            HEADER
+========================================== */
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    background:rgba(0,0,0,.75);
+
+    backdrop-filter:blur(12px);
+
+    z-index:1000;
+
+    box-shadow:0 2px 15px rgba(0,0,0,.35);
+
+}
+
+
+
+/* ==========================================
+            NAVIGATION
+========================================== */
+
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    width:90%;
+
+    margin:auto;
+
+    height:80px;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.logo img{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+.logo-text h1{
+
+    color:#FFD700;
+
+    font-size:1.4rem;
+
+    margin-bottom:4px;
+
+}
+
+.logo-text span{
+
+    color:#ddd;
+
+    font-size:.85rem;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:30px;
+
+}
+
+nav ul li{
+
+    list-style:none;
+
+}
+
+nav ul li a{
+
+    color:#fff;
+
+    font-weight:600;
+
+    transition:.35s;
+
+    position:relative;
+
+}
+
+nav ul li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:2px;
+
+    background:#FFD700;
+
+    transition:.35s;
+
+}
+
+nav ul li a:hover{
+
+    color:#FFD700;
+
+}
+
+nav ul li a:hover::after{
+
+    width:100%;
+
+}
+
+.active{
+
+    color:#FFD700 !important;
+
+}
+
+/* ==========================================
+                HERO SECTION
+========================================== */
+
+.hero{
+
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+    url("../images/home/worship.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    padding:0 20px;
+
+}
+
+.hero-content{
+
+    max-width:850px;
+
+}
+
+.hero-subtitle{
+
+    display:inline-block;
+
+    background:#FFD700;
+
+    color:#111;
+
+    padding:10px 24px;
+
+    border-radius:50px;
+
+    font-weight:bold;
+
+    font-size:.95rem;
+
+    margin-bottom:25px;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+}
+
+.hero h2{
+
+    font-size:3.8rem;
+
+    margin-bottom:25px;
+
+    line-height:1.2;
+
+    color:#fff;
+
+}
+
+.hero p{
+
+    font-size:1.15rem;
+
+    color:#eee;
+
+    max-width:750px;
+
+    margin:0 auto 40px;
+
+    line-height:1.9;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+/* ==========================================
+            ABOUT HERO
+========================================== */
+
+.about-hero{
+
+    height:65vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("../images/about/about-banner.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:0 20px;
+
+}
+
+.about-hero .hero-content{
+
+    max-width:850px;
+
+}
+
+.about-hero h2{
+
+    font-size:3.8rem;
+
+    color:#fff;
+
+    margin-bottom:25px;
+
+    line-height:1.2;
+
+}
+
+.about-hero p{
+
+    color:#eee;
+
+    font-size:1.15rem;
+
+    line-height:1.8;
+
+}
+
+.about-hero .hero-subtitle{
+
+    display:inline-block;
+
+    background:#FFD700;
+
+    color:#111;
+
+    padding:10px 25px;
+
+    border-radius:50px;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+}
+/* ==========================================
+            ABOUT PAGE SECTIONS
+========================================== */
+
+.about-hero + section{
+
+    padding-top:90px;
+
+}
+
+.welcome{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+.welcome-image img{
+
+    width:100%;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+}
+
+.welcome-text h2{
+
+    color:#FFD700;
+
+    font-size:2.2rem;
+
+    margin-bottom:25px;
+
+}
+
+.welcome-text p{
+
+    color:#ddd;
+
+    margin-bottom:20px;
+
+    line-height:1.9;
+
+}
+
+/* ==========================================
+                BUTTONS
+========================================== */
+
+.btn{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    transition:.35s;
+
+    font-size:1rem;
+
+}
+
+.btn-primary{
+
+    background:#FFD700;
+
+    color:#111;
+
+}
+
+.btn-primary:hover{
+
+    background:#fff;
+
+    transform:translateY(-4px);
+
+}
+
+.btn-secondary{
+
+    border:2px solid #FFD700;
+
+    color:#FFD700;
+
+}
+
+.btn-secondary:hover{
+
+    background:#FFD700;
+
+    color:#111;
+
+    transform:translateY(-4px);
+
+}
+
+/* ==========================================
+        SCROLL REVEAL ANIMATION
+========================================== */
+
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:all .8s ease;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* ==========================================
+        HERO RESPONSIVE
+========================================== */
+
+@media (max-width:768px){
+
+    nav{
+
+        flex-direction:row;
+        justify-content:space-between;
+        align-items:center;
+
+    }
+
+    .menu-toggle{
+
+        display:block;
+
+    }
+
+    nav ul{
+
+        position:absolute;
+        top:80px;
+        left:0;
+        width:100%;
+        background:#111;
+
+        flex-direction:column;
+        text-align:center;
+
+        max-height:0;
+        overflow:hidden;
+
+        transition:.4s;
+        gap:0;
+
+    }
+
+    nav ul.mobile-active{
+
+        max-height:500px;
+        padding:20px 0;
+
+    }
+
+    nav ul li{
+
+        padding:15px 0;
+
+    }
+
+    .hero h2{
+
+        font-size:2.5rem;
+
+    }
+
+    .hero p{
+
+        font-size:1rem;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+        align-items:center;
+
+    }
+
+}
+/* ==========================================
+        ABOUT HERO RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .about-hero{
+
+        height:55vh;
+
+    }
+
+    .about-hero h2{
+
+        font-size:2.5rem;
+
+    }
+
+    .about-hero p{
+
+        font-size:1rem;
+
+    }
+
+}
+
+
+/* ==========================================
+            WELCOME SECTION
+========================================== */
+
+.welcome{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+.welcome-image img{
+
+    width:100%;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.45);
+
+}
+
+.welcome-text h2{
+
+    color:#FFD700;
+
+    margin-bottom:20px;
+
+    font-size:2rem;
+
+}
+
+.welcome-text p{
+
+    color:#ddd;
+
+    margin-bottom:20px;
+
+    line-height:1.9;
+
+}
+
+/* ==========================================
+                CARDS
+========================================== */
+
+/* ==========================================
+            ABOUT CARDS
+========================================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:35px;
+
+    margin-top:50px;
+
+}
+
+.card{
+
+    background:#1b1b1b;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    transition:.4s ease;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.4);
+
+}
+
+.card-content{
+
+    padding:30px;
+
+}
+
+.card-content h3{
+
+    color:#FFD700;
+
+    margin-bottom:18px;
+
+    font-size:1.5rem;
+
+}
+
+.card-content h4{
+
+    color:#bbb;
+
+    margin-bottom:15px;
+
+    font-weight:500;
+
+}
+
+.card-content p{
+
+    color:#ddd;
+
+    line-height:1.8;
+
+    margin-bottom:15px;
+
+}
+
+/* ==========================================
+            FEATURE BOX
+========================================== */
+
+.verse{
+
+    background:#1b1b1b;
+
+    padding:70px 50px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    max-width:950px;
+
+    margin:auto;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+}
+
+.verse p{
+
+    font-size:1.15rem;
+
+    line-height:2;
+
+    color:#eee;
+
+    margin-bottom:30px;
+
+}
+
+.verse h3{
+
+    color:#FFD700;
+
+    font-size:1.4rem;
+
+}
+
+/* ==========================================
+            CONTENT RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .welcome{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .welcome-text{
+
+        order:2;
+
+    }
+
+    .welcome-image{
+
+        order:1;
+
+    }
+
+    .welcome-text h2{
+
+        font-size:1.8rem;
+
+    }
+
+}
+
+/* ==========================================
+                FOOTER
+========================================== */
+
+footer{
+
+    background:#0b0b0b;
+
+    padding:70px 8% 30px;
+
+    margin-top:80px;
+
+}
+
+.footer-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:50px;
+
+    margin-bottom:50px;
+
+}
+
+.footer-column h2,
+.footer-column h3{
+
+    color:#FFD700;
+
+    margin-bottom:20px;
+
+}
+
+.footer-column p{
+
+    color:#ccc;
+
+    line-height:1.8;
+
+    margin-bottom:12px;
+
+}
+
+.footer-column a{
+
+    color:#ccc;
+
+    transition:.3s;
+
+}
+
+.footer-column a:hover{
+
+    color:#FFD700;
+
+    padding-left:8px;
+
+}
+
+footer hr{
+
+    border:none;
+
+    border-top:1px solid rgba(255,255,255,.15);
+
+    margin:35px 0;
+
+}
+
+.footer-bottom{
+
+    text-align:center;
+
+}
+
+.footer-bottom p{
+
+    color:#999;
+
+    margin-bottom:10px;
+
+    font-size:.95rem;
+
+}
+
+.footer-bottom strong{
+
+    color:#FFD700;
+
+}
+
+/* ==========================================
+            SECTION SPACING
+========================================== */
+
+/* Apply background colors to normal sections only.
+   Exclude all hero/banner sections so their
+   background images remain visible. */
+
+section:not(.about-hero)
+:not(.gallery-hero)
+:not(.ministries-hero)
+:not(.events-hero)
+:not(.contact-hero):nth-child(even){
+
+    background:#161616;
+
+}
+
+section:not(.about-hero)
+:not(.gallery-hero)
+:not(.ministries-hero)
+:not(.events-hero)
+:not(.contact-hero):nth-child(odd){
+
+    background:#111;
+
+}
+
+/* ==========================================
+            HOVER EFFECTS
+========================================== */
+
+.card,
+.btn,
+nav a{
+
+    transition:all .35s ease;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+/* ==========================================
+            IMAGE EFFECTS
+========================================== */
+
+.card img{
+
+    transition:.5s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.05);
+
+}
+/* ==========================================
+            TEXT SELECTION
+========================================== */
+
+::selection{
+
+    background:#FFD700;
+
+    color:#111;
+
+}
+/* ==========================================
+            SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#FFD700;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#f4c400;
+
+}
+/* ==========================================
+            RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width:991px){
+
+    nav{
+
+        flex-direction:column;
+
+        height:auto;
+
+        padding:20px 0;
+
+    }
+
+    nav ul{
+
+        margin-top:20px;
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:20px;
+
+    }
+
+    .hero h2{
+
+        font-size:3rem;
+
+    }
+
+    .section-title{
+
+        font-size:2rem;
+
+    }
+
+}
+
+
+
+@media (max-width:768px){
+
+    section{
+
+        padding:70px 6%;
+
+    }
+
+    .logo{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .logo img{
+
+        width:70px;
+
+        height:70px;
+
+    }
+
+    .hero{
+
+        height:90vh;
+
+    }
+
+    .hero-subtitle{
+
+        font-size:.8rem;
+
+    }
+
+    .hero h2{
+
+        font-size:2.3rem;
+
+    }
+
+    .hero p{
+
+        font-size:1rem;
+
+    }
+
+    .welcome{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .footer-container{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+}
+
+
+
+@media (max-width:480px){
+
+    .hero h2{
+
+        font-size:2rem;
+
+    }
+
+    .hero p{
+
+        font-size:.95rem;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .hero-buttons{
+
+        width:100%;
+
+    }
+
+}
+
+/* ==========================================
+            ANIMATIONS
+========================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+.hero-content{
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+
+
+.card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+
+
+.welcome{
+
+    animation:fadeUp 1s ease;
+
+}
+
+
+
+.verse{
+
+    animation:fadeUp 1s ease;
+
+}
+.btn{
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+}
+.hero h2{
+
+    font-size:4rem;
+
+    font-weight:800;
+
+    line-height:1.15;
+
+    margin-bottom:25px;
+
+    text-shadow:2px 2px 12px rgba(0,0,0,.45);
+
+}
+.section-title{
+
+    text-align:center;
+
+    color:#FFD700;
+
+    font-size:2.6rem;
+
+    margin-bottom:20px;
+
+    position:relative;
+
+}
+
+
+
+.section-title::after{
+
+    content:"";
+
+    width:90px;
+
+    height:4px;
+
+    background:#FFD700;
+
+    display:block;
+
+    margin:18px auto;
+
+    border-radius:10px;
+
+}
+.card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.45);
+
+}
+.card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+
+
+.card:hover img{
+
+    transform:scale(1.08);
+
+}
+.card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+
+
+.card:hover img{
+
+    transform:scale(1.08);
+
+}
+/* ==========================================
+        BACK TO TOP BUTTON
+========================================== */
+
+#backToTop{
+
+    position:fixed;
+
+    bottom:30px;
+
+    right:30px;
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#FFD700;
+
+    color:#111;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.35);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(20px);
+
+    transition:all .35s ease;
+
+    z-index:999;
+
+}
+
+#backToTop:hover{
+
+    background:#fff;
+
+    transform:translateY(-5px);
+
+}
+
+.show-top{
+
+    opacity:1 !important;
+
+    visibility:visible !important;
+
+    transform:translateY(0) !important;
+
+}
+
+/* ==========================================
+        MOBILE MENU BUTTON
+========================================== */
+
+.menu-toggle{
+
+    display:none;
+
+    font-size:2rem;
+
+    color:#FFD700;
+
+    cursor:pointer;
+
+    user-select:none;
+
+}
+
+/* ==========================================
+        STICKY HEADER
+========================================== */
+
+header.sticky{
+
+    background:rgba(0,0,0,.95);
+
+    box-shadow:0 5px 20px rgba(0,0,0,.4);
+
+}
+
+
+
+/* ==========================================
+        PAGE LOAD
+========================================== */
+
+body{
+
+    opacity:0;
+
+    transition:opacity .4s ease;
+
+}
+
+
+
+body.loaded{
+
+    opacity:1;
+
+}
+
+/* ==========================================
+        VISION & MISSION LISTS
+========================================== */
+
+.card-content ul{
+
+    padding-left:20px;
+
+}
+
+.card-content ul li{
+
+    color:#ddd;
+
+    margin-bottom:15px;
+
+    line-height:1.8;
+
+}
+/* ==========================================
+        ABOUT RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .welcome{
+
+        grid-template-columns:1fr;
+
+        gap:40px;
+
+        text-align:center;
+
+    }
+
+    .welcome-text{
+
+        order:2;
+
+    }
+
+    .welcome-image{
+
+        order:1;
+
+    }
+
+    .welcome-text h2{
+
+        font-size:1.8rem;
+
+    }
+
+}
+
+/* ==========================================
+        LEADERSHIP SECTION
+========================================== */
+
+.card img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.06);
+
+}
+
+.card-content h4{
+
+    color:#FFD700;
+
+    font-size:1rem;
+
+    margin-bottom:20px;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+        WHY WORSHIP WITH US
+========================================== */
+
+.section-intro{
+
+    max-width:850px;
+
+    margin:0 auto 50px;
+
+    text-align:center;
+
+    color:#ddd;
+
+    line-height:1.8;
+
+    font-size:1.05rem;
+
+}
+/* ==========================================
+        CALL TO ACTION
+========================================== */
+
+.verse{
+
+    background:#1b1b1b;
+
+    padding:70px 50px;
+
+    border-radius:20px;
+
+    max-width:950px;
+
+    margin:auto;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+}
+
+.verse h2{
+
+    font-size:2.3rem;
+
+    margin-bottom:20px;
+
+}
+
+.verse p{
+
+    color:#ddd;
+
+    line-height:1.9;
+
+    margin-bottom:35px;
+
+    font-size:1.1rem;
+
+}
+
+
+/* ==========================================
+        CARD EFFECTS
+========================================== */
+
+.card{
+
+    transition:all .4s ease;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.45);
+
+}
+
+.card img{
+
+    transition:transform .5s ease;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================================
+            ABOUT PAGE POLISH
+========================================== */
+
+.about-hero .hero-content{
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+.about-hero h2{
+
+    text-shadow:2px 2px 12px rgba(0,0,0,.45);
+
+}
+
+.welcome-image{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+}
+
+.welcome-image img{
+
+    transition:transform .6s ease;
+
+}
+
+.welcome-image:hover img{
+
+    transform:scale(1.08);
+
+}
+/* ==========================================
+            LIST STYLING
+========================================== */
+
+.card-content ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.card-content ul li{
+
+    position:relative;
+
+    padding-left:30px;
+
+    margin-bottom:18px;
+
+    line-height:1.8;
+
+    color:#ddd;
+
+}
+
+.card-content ul li::before{
+
+    content:"✓";
+
+    position:absolute;
+
+    left:0;
+
+    color:#FFD700;
+
+    font-weight:bold;
+
+}
+/* ==========================================
+            ABOUT BUTTONS
+========================================== */
+
+.welcome .btn{
+
+    margin-top:15px;
+
+}
+
+.verse .btn{
+
+    margin-top:15px;
+
+}
+/* ==========================================
+            ABOUT BUTTONS
+========================================== */
+
+.welcome .btn{
+
+    margin-top:15px;
+
+}
+
+.verse .btn{
+
+    margin-top:15px;
+
+}
+
+/* ==========================================
+            MINISTRIES HERO
+========================================== */
+
+.ministries-hero{
+
+    height:70vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("../images/ministries/ministries-banner.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:0 20px;
+
+}
+
+.ministries-hero .hero-content{
+
+    max-width:900px;
+
+}
+
+.ministries-hero .hero-subtitle{
+
+    display:inline-block;
+
+    background:#FFD700;
+
+    color:#111;
+
+    padding:10px 25px;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+}
+
+.ministries-hero h2{
+
+    font-size:4rem;
+
+    color:#fff;
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+
+}
+
+.ministries-hero p{
+
+    color:#eee;
+
+    font-size:1.15rem;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+/* ==========================================
+        MINISTRIES HERO BUTTONS
+========================================== */
+
+.ministries-hero .hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+/* ==========================================
+        MINISTRIES HERO RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .ministries-hero{
+
+        height:60vh;
+
+    }
+
+    .ministries-hero h2{
+
+        font-size:2.5rem;
+
+    }
+
+    .ministries-hero p{
+
+        font-size:1rem;
+
+    }
+
+    .ministries-hero .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+}
+
+/* ==========================================
+            MINISTRIES SECTIONS
+========================================== */
+
+#ministries{
+
+    padding-top:100px;
+
+}
+
+#ministries .welcome{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+#ministries .welcome-image{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+}
+
+#ministries .welcome-image img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:20px;
+
+    transition:.6s;
+
+}
+
+#ministries .welcome-image:hover img{
+
+    transform:scale(1.08);
+
+}
+
+#ministries .welcome-text h2{
+
+    color:#FFD700;
+
+    font-size:2.2rem;
+
+    margin-bottom:25px;
+
+}
+
+#ministries .welcome-text p{
+
+    color:#ddd;
+
+    line-height:1.9;
+
+    margin-bottom:20px;
+
+}
+
+/* ==========================================
+            MINISTRY CARDS
+========================================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:35px;
+
+    margin-top:50px;
+
+}
+
+.card{
+
+    background:#1b1b1b;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.4s ease;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.4);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:240px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.card-content{
+
+    padding:30px;
+
+}
+
+.card-content h3{
+
+    color:#FFD700;
+
+    margin-bottom:18px;
+
+    font-size:1.5rem;
+
+}
+
+.card-content p{
+
+    color:#ddd;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+            MINISTRY IMAGES
+========================================== */
+
+.card img{
+
+    display:block;
+
+}
+
+.card-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-start;
+
+    height:100%;
+
+}
+
+/* ==========================================
+        MINISTRIES RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    #ministries .welcome{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+        gap:40px;
+
+    }
+
+    #ministries .welcome-text{
+
+        order:2;
+
+    }
+
+    #ministries .welcome-image{
+
+        order:1;
+
+    }
+
+    #ministries .welcome-text h2{
+
+        font-size:1.8rem;
+
+    }
+
+}
+
+
+/* ==========================================
+        MINISTRIES PAGE POLISH
+========================================== */
+
+.ministries-hero .hero-content{
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+.ministries-hero h2{
+
+    text-shadow:2px 2px 12px rgba(0,0,0,.45);
+
+}
+
+.ministries-hero .hero-buttons{
+
+    margin-top:35px;
+
+}
+
+/* ==========================================
+        MINISTRY CARD EFFECTS
+========================================== */
+
+.card{
+
+    transition:all .4s ease;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.45);
+
+}
+
+.card img{
+
+    transition:transform .5s ease;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.card-content h3{
+
+    transition:.3s ease;
+
+}
+
+.card:hover h3{
+
+    color:#ffffff;
+
+}
+
+/* ==========================================
+        MINISTRIES BUTTONS
+========================================== */
+
+#ministries .btn{
+
+    margin-top:20px;
+
+}
+
+.verse .btn{
+
+    margin-top:20px;
+
+}
+
+/* ==========================================
+        MINISTRIES SPACING
+========================================== */
+
+#ministries{
+
+    margin-bottom:100px;
+
+}
+
+.cards{
+
+    margin-top:60px;
+
+}
+
+.section-intro{
+
+    max-width:850px;
+
+    margin:0 auto 50px;
+
+}
+/* ==========================================
+        FINAL RESPONSIVE
+========================================== */
+
+@media(max-width:991px){
+
+    .ministries-hero h2{
+
+        font-size:3rem;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .ministries-hero{
+
+        height:60vh;
+
+    }
+
+    .ministries-hero h2{
+
+        font-size:2.2rem;
+
+    }
+
+    .ministries-hero p{
+
+        font-size:1rem;
+
+    }
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .card img{
+
+        height:230px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .ministries-hero{
+
+        height:55vh;
+
+    }
+
+    .ministries-hero h2{
+
+        font-size:1.8rem;
+
+    }
+
+    .ministries-hero p{
+
+        font-size:.95rem;
+
+    }
+
+}
+
+/* ==========================================
+            GALLERY HERO
+========================================== */
+
+.gallery-hero{
+
+    height:70vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("../images/gallery/gallery-banner.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:0 20px;
+
+}
+
+.gallery-hero .hero-content{
+
+    max-width:900px;
+
+}
+
+.gallery-hero .hero-subtitle{
+
+    display:inline-block;
+
+    background:#FFD700;
+
+    color:#111;
+
+    padding:10px 25px;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+}
+
+.gallery-hero h2{
+
+    font-size:4rem;
+
+    color:#fff;
+
+    margin-bottom:25px;
+
+    line-height:1.2;
+
+}
+
+.gallery-hero p{
+
+    color:#eee;
+
+    font-size:1.15rem;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+/* ==========================================
+        GALLERY HERO BUTTONS
+========================================== */
+
+.gallery-hero .hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+/* ==========================================
+        GALLERY HERO ANIMATION
+========================================== */
+
+.gallery-hero .hero-content{
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+.gallery-hero h2{
+
+    text-shadow:2px 2px 12px rgba(0,0,0,.45);
+
+}
+/* ==========================================
+        GALLERY HERO RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .gallery-hero{
+
+        height:60vh;
+
+    }
+
+    .gallery-hero h2{
+
+        font-size:2.5rem;
+
+    }
+
+    .gallery-hero p{
+
+        font-size:1rem;
+
+    }
+
+    .gallery-hero .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+}
+
+/* ==========================================
+            GALLERY SECTIONS
+========================================== */
+
+#gallery{
+
+    padding-top:100px;
+
+}
+
+#gallery .cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+
+    margin-top:50px;
+
+}
+
+/* ==========================================
+            GALLERY CARDS
+========================================== */
+
+#gallery .card{
+
+    background:#1b1b1b;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.4s ease;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+
+}
+
+#gallery .card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.45);
+
+}
+
+/* ==========================================
+            GALLERY IMAGES
+========================================== */
+
+#gallery .card img{
+
+    width:100%;
+
+    height:280px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:transform .6s ease;
+
+}
+
+#gallery .card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================================
+            GALLERY CONTENT
+========================================== */
+
+#gallery .card-content{
+
+    padding:30px;
+
+}
+
+#gallery .card-content h3{
+
+    color:#FFD700;
+
+    font-size:1.5rem;
+
+    margin-bottom:15px;
+
+    transition:.3s;
+
+}
+
+#gallery .card:hover h3{
+
+    color:#ffffff;
+
+}
+
+#gallery .card-content p{
+
+    color:#ddd;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+        GALLERY RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    #gallery .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    #gallery .card img{
+
+        height:240px;
+
+    }
+
+}
+/* ==========================================
+            GALLERY PAGE POLISH
+========================================== */
+
+.gallery-hero .hero-content{
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+.gallery-hero h2{
+
+    text-shadow:2px 2px 12px rgba(0,0,0,.45);
+
+}
+
+.gallery-hero .hero-buttons{
+
+    margin-top:35px;
+
+}
+/* ==========================================
+        GALLERY CARD EFFECTS
+========================================== */
+
+#gallery .card{
+
+    transition:all .4s ease;
+
+}
+
+#gallery .card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.45);
+
+}
+
+#gallery .card img{
+
+    transition:transform .6s ease;
+
+}
+
+#gallery .card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+#gallery .card-content h3{
+
+    transition:.3s ease;
+
+}
+
+#gallery .card:hover h3{
+
+    color:#ffffff;
+
+}
+/* ==========================================
+        GALLERY SECTIONS
+========================================== */
+
+.section-intro{
+
+    max-width:850px;
+
+    margin:0 auto 50px;
+
+    text-align:center;
+
+    color:#ddd;
+
+    line-height:1.8;
+
+}
+
+.verse{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+/* ==========================================
+        GALLERY SPACING
+========================================== */
+
+#gallery{
+
+    margin-bottom:100px;
+
+}
+
+.cards{
+
+    margin-top:60px;
+
+}
+
+footer{
+
+    margin-top:80px;
+
+}
+/* ==========================================
+        FINAL RESPONSIVE
+========================================== */
+
+@media(max-width:991px){
+
+    .gallery-hero h2{
+
+        font-size:3rem;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .gallery-hero{
+
+        height:60vh;
+
+    }
+
+    .gallery-hero h2{
+
+        font-size:2.2rem;
+
+    }
+
+    .gallery-hero p{
+
+        font-size:1rem;
+
+    }
+
+    .gallery-hero .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    #gallery .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    #gallery .card img{
+
+        height:230px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .gallery-hero{
+
+        height:55vh;
+
+    }
+
+    .gallery-hero h2{
+
+        font-size:1.8rem;
+
+    }
+
+    .gallery-hero p{
+
+        font-size:.95rem;
+
+    }
+
+}
+
+
+/* ==========================================
+            EVENTS HERO
+========================================== */
+
+.events-hero{
+
+    height:70vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("../images/events/events-banner.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:0 20px;
+
+}
+
+.events-hero .hero-content{
+
+    max-width:900px;
+
+}
+
+.events-hero .hero-subtitle{
+
+    display:inline-block;
+
+    background:#FFD700;
+
+    color:#111;
+
+    padding:10px 25px;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+}
+
+.events-hero h2{
+
+    font-size:4rem;
+
+    color:#fff;
+
+    margin-bottom:25px;
+
+    line-height:1.2;
+
+}
+
+.events-hero p{
+
+    color:#eee;
+
+    font-size:1.15rem;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+/* ==========================================
+        EVENTS HERO BUTTONS
+========================================== */
+
+.events-hero .hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+/* ==========================================
+        EVENTS HERO ANIMATION
+========================================== */
+
+.events-hero .hero-content{
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+.events-hero h2{
+
+    text-shadow:2px 2px 12px rgba(0,0,0,.45);
+
+}
+/* ==========================================
+        EVENTS HERO RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .events-hero{
+
+        height:60vh;
+
+    }
+
+    .events-hero h2{
+
+        font-size:2.5rem;
+
+    }
+
+    .events-hero p{
+
+        font-size:1rem;
+
+    }
+
+    .events-hero .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+}
+/* ==========================================
+            EVENTS SECTIONS
+========================================== */
+
+#services{
+
+    padding-top:100px;
+
+}
+
+#services .cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+
+    margin-top:50px;
+
+}
+/* ==========================================
+        WEEKLY SERVICE CARDS
+========================================== */
+
+#services .card{
+
+    background:#1b1b1b;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.4s ease;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+
+}
+
+#services .card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.45);
+
+}
+/* ==========================================
+            EVENT IMAGES
+========================================== */
+
+#services .card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:transform .6s ease;
+
+}
+
+#services .card:hover img{
+
+    transform:scale(1.08);
+
+}
+/* ==========================================
+            EVENT CONTENT
+========================================== */
+
+#services .card-content{
+
+    padding:30px;
+
+}
+
+#services .card-content h3{
+
+    color:#FFD700;
+
+    font-size:1.5rem;
+
+    margin-bottom:18px;
+
+    transition:.3s;
+
+}
+
+#services .card:hover h3{
+
+    color:#ffffff;
+
+}
+
+#services .card-content p{
+
+    color:#ddd;
+
+    line-height:1.8;
+
+    margin-bottom:15px;
+
+}
+/* ==========================================
+        UPCOMING EVENT SECTION
+========================================== */
+
+.welcome{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+.welcome-image{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+}
+
+.welcome-image img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:20px;
+
+    transition:.6s ease;
+
+}
+
+.welcome-image:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.welcome-text h2{
+
+    color:#FFD700;
+
+    margin-bottom:25px;
+
+    font-size:2.2rem;
+
+}
+
+.welcome-text p{
+
+    color:#ddd;
+
+    line-height:1.9;
+
+    margin-bottom:20px;
+
+}
+/* ==========================================
+        EVENTS RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    #services .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    #services .card img{
+
+        height:230px;
+
+    }
+
+    .welcome{
+
+        grid-template-columns:1fr;
+
+        gap:40px;
+
+        text-align:center;
+
+    }
+
+    .welcome-image{
+
+        order:1;
+
+    }
+
+    .welcome-text{
+
+        order:2;
+
+    }
+
+    .welcome-text h2{
+
+        font-size:1.8rem;
+
+    }
+
+}
+
+
+/* ==========================================
+            EVENTS PAGE POLISH
+========================================== */
+
+.events-hero .hero-content{
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+.events-hero h2{
+
+    text-shadow:2px 2px 12px rgba(0,0,0,.45);
+
+}
+
+.events-hero .hero-buttons{
+
+    margin-top:35px;
+
+}
+/* ==========================================
+        EVENT CARD EFFECTS
+========================================== */
+
+#services .card{
+
+    transition:all .4s ease;
+
+}
+
+#services .card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.45);
+
+}
+
+#services .card img{
+
+    transition:transform .6s ease;
+
+}
+
+#services .card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+#services .card-content h3{
+
+    transition:.3s ease;
+
+}
+
+#services .card:hover h3{
+
+    color:#ffffff;
+
+}
+/* ==========================================
+            CHURCH CALENDAR
+========================================== */
+
+.section-intro{
+
+    max-width:850px;
+
+    margin:0 auto 50px;
+
+    text-align:center;
+
+    color:#ddd;
+
+    line-height:1.8;
+
+}
+
+.verse{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+/* ==========================================
+            EVENTS SPACING
+========================================== */
+
+#services{
+
+    margin-bottom:100px;
+
+}
+
+.cards{
+
+    margin-top:60px;
+
+}
+
+footer{
+
+    margin-top:80px;
+
+}
+
+/* ==========================================
+            FINAL RESPONSIVE
+========================================== */
+
+@media(max-width:991px){
+
+    .events-hero h2{
+
+        font-size:3rem;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .events-hero{
+
+        height:60vh;
+
+    }
+
+    .events-hero h2{
+
+        font-size:2.2rem;
+
+    }
+
+    .events-hero p{
+
+        font-size:1rem;
+
+    }
+
+    .events-hero .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    #services .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    #services .card img{
+
+        height:230px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .events-hero{
+
+        height:55vh;
+
+    }
+
+    .events-hero h2{
+
+        font-size:1.8rem;
+
+    }
+
+    .events-hero p{
+
+        font-size:.95rem;
+
+    }
+
+}
+
+/* ==========================================
+            CONTACT HERO
+========================================== */
+
+.contact-hero{
+
+    height:70vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("../images/contact/contact-banner.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:0 20px;
+
+}
+
+.contact-hero .hero-content{
+
+    max-width:900px;
+
+}
+
+.contact-hero .hero-subtitle{
+
+    display:inline-block;
+
+    background:#FFD700;
+
+    color:#111;
+
+    padding:10px 25px;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+}
+
+.contact-hero h2{
+
+    font-size:4rem;
+
+    color:#fff;
+
+    margin-bottom:25px;
+
+    line-height:1.2;
+
+}
+
+.contact-hero p{
+
+    color:#eee;
+
+    font-size:1.15rem;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+/* ==========================================
+        CONTACT HERO BUTTONS
+========================================== */
+
+.contact-hero .hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+/* ==========================================
+        CONTACT HERO ANIMATION
+========================================== */
+
+.contact-hero .hero-content{
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+.contact-hero h2{
+
+    text-shadow:2px 2px 12px rgba(0,0,0,.45);
+
+}
+/* ==========================================
+        CONTACT HERO RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .contact-hero{
+
+        height:60vh;
+
+    }
+
+    .contact-hero h2{
+
+        font-size:2.5rem;
+
+    }
+
+    .contact-hero p{
+
+        font-size:1rem;
+
+    }
+
+    .contact-hero .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+}
+/* ==========================================
+        CONTACT HERO RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .contact-hero{
+
+        height:60vh;
+
+    }
+
+    .contact-hero h2{
+
+        font-size:2.5rem;
+
+    }
+
+    .contact-hero p{
+
+        font-size:1rem;
+
+    }
+
+    .contact-hero .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+}
+/* ==========================================
+        CONTACT CARD CONTENT
+========================================== */
+
+#contact-info .card-content{
+
+    padding:30px;
+
+}
+
+#contact-info .card-content h3{
+
+    color:#FFD700;
+
+    font-size:1.5rem;
+
+    margin-bottom:20px;
+
+}
+
+#contact-info .card-content p{
+
+    color:#ddd;
+
+    line-height:1.8;
+
+    margin-bottom:15px;
+
+}
+
+#contact-info .card-content em{
+
+    color:#aaa;
+
+    font-size:.9rem;
+
+}
+/* ==========================================
+            GOOGLE MAP
+========================================== */
+
+.map-container{
+
+    width:100%;
+
+    max-width:1200px;
+
+    margin:60px auto;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+}
+
+.map-container iframe{
+
+    display:block;
+
+    width:100%;
+
+}
+/* ==========================================
+            SOCIAL BUTTONS
+========================================== */
+
+#contact-info .btn{
+
+    margin-top:15px;
+
+    display:inline-block;
+
+}
+/* ==========================================
+        PRAYER & VISIT SECTION
+========================================== */
+
+.welcome{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+.welcome-image{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+}
+
+.welcome-image img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:20px;
+
+    transition:.6s;
+
+}
+
+.welcome-image:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.welcome-text h2{
+
+    color:#FFD700;
+
+    margin-bottom:20px;
+
+    font-size:2.2rem;
+
+}
+
+.welcome-text p{
+
+    color:#ddd;
+
+    line-height:1.9;
+
+    margin-bottom:20px;
+
+}
+/* ==========================================
+        CONTACT RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    #contact-info .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .welcome{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+        gap:40px;
+
+    }
+
+    .welcome-image{
+
+        order:1;
+
+    }
+
+    .welcome-text{
+
+        order:2;
+
+    }
+
+    .welcome-text h2{
+
+        font-size:1.8rem;
+
+    }
+
+}
+/* ==========================================
+            CONTACT PAGE POLISH
+========================================== */
+
+.contact-hero .hero-content{
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+.contact-hero h2{
+
+    text-shadow:2px 2px 12px rgba(0,0,0,.45);
+
+}
+
+.contact-hero .hero-buttons{
+
+    margin-top:35px;
+
+}
+/* ==========================================
+        CONTACT CARD EFFECTS
+========================================== */
+
+#contact-info .card{
+
+    transition:all .4s ease;
+
+}
+
+#contact-info .card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.45);
+
+}
+
+#contact-info .card-content h3{
+
+    transition:.3s ease;
+
+}
+
+#contact-info .card:hover h3{
+
+    color:#ffffff;
+
+}
+
+#contact-info .btn{
+
+    transition:.3s ease;
+
+}
+/* ==========================================
+            MAP STYLING
+========================================== */
+
+.map-container{
+
+    border:4px solid #FFD700;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-top:40px;
+
+    margin-bottom:80px;
+
+}
+/* ==========================================
+            SOCIAL MEDIA
+========================================== */
+
+.social-links{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    margin-top:40px;
+
+}
+
+.social-links a{
+
+    text-decoration:none;
+
+    transition:.3s ease;
+
+}
+
+.social-links a:hover{
+
+    transform:translateY(-5px);
+
+}
+/* ==========================================
+            CONTACT SPACING
+========================================== */
+
+#contact-info{
+
+    margin-bottom:100px;
+
+}
+
+.cards{
+
+    margin-top:60px;
+
+}
+
+.verse{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+footer{
+
+    margin-top:80px;
+
+}
+/* ==========================================
+            FINAL RESPONSIVE
+========================================== */
+
+@media(max-width:991px){
+
+    .contact-hero h2{
+
+        font-size:3rem;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .contact-hero{
+
+        height:60vh;
+
+    }
+
+    .contact-hero h2{
+
+        font-size:2.2rem;
+
+    }
+
+    .contact-hero p{
+
+        font-size:1rem;
+
+    }
+
+    .contact-hero .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .map-container iframe{
+
+        height:300px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .contact-hero{
+
+        height:55vh;
+
+    }
+
+    .contact-hero h2{
+
+        font-size:1.8rem;
+
+    }
+
+    .contact-hero p{
+
+        font-size:.95rem;
+
+    }
+
+}

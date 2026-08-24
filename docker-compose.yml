@@ -1,0 +1,12 @@
+services:
+  website:
+    image: nginx:latest
+    container_name: church-website
+
+    ports:
+      - "8080:80"
+
+    volumes:
+      - .:/usr/share/nginx/html
+
+    restart: unless-stopped
